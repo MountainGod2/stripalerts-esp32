@@ -161,7 +161,7 @@ class BLEManager:
 
                         self._connection = None
                         log_info("BLE Disconnected")
-                except asyncio.CancelledError:  # noqa: PERF203 - Must re-raise to properly cancel
+                except asyncio.CancelledError:
                     raise
                 except Exception as e:
                     log_error(f"BLE Advertise error: {e}")

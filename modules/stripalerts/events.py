@@ -77,7 +77,7 @@ class EventManager:
                 for handler in handlers[event_type]:
                     try:
                         await handler(data)
-                    except asyncio.CancelledError:  # noqa: PERF203 - Must re-raise to properly cancel
+                    except asyncio.CancelledError:
                         raise
                     except Exception as e:
                         log_error(f"Error in event handler for '{event_type}': {e}")
