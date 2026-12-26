@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "MicroPython for the Chaturbate Events API on ESP32"
 readme = "README.md"
 authors = [{ name = "MountainGod2", email = "admin@reid.ca" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = []
 
 [project.optional-dependencies]
@@ -24,7 +24,7 @@ dev = [
 
 [tool.ruff]
 exclude = ["micropython", "typings"]
-target-version = "py310"
+target-version = "py311"
 line-length = 100
 lint.select = ["E", "F", "W", "I", "PYI", "PERF", "RUF", "FBT", "D", "ANN", "PLR", "ARG"]
 lint.ignore = ["D203", "D213", "RUF005", "RUF037"]
@@ -53,7 +53,7 @@ format.indent-style = "space"
 
 [tool.mypy]
 platform = "linux"
-python_version = "3.10"
+python_version = "3.11"
 mypy_path = "typings"
 custom_typeshed_dir = "typings"
 files = "src, modules"
