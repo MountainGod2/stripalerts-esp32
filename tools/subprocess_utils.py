@@ -55,7 +55,7 @@ def retry(
     return decorator
 
 
-def run_command(  # noqa: PLR0913
+def run_command(  # noqa: PLR0913, PLR0917
     cmd: list[str],
     cwd: str | Path | None = None,
     env: dict[str, str] | None = None,

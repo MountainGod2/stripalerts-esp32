@@ -167,7 +167,7 @@ def clean(
 
 @app.command()
 @handle_errors
-def deploy(  # noqa: PLR0913
+def deploy(  # noqa: PLR0913, PLR0917
     board: Annotated[
         str,
         typer.Option("--board", "-b", help="ESP32 board variant"),
